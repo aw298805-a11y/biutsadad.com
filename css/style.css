@@ -1,0 +1,1082 @@
+/* General styles */
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: "Tajawal", sans-serif;
+}
+
+/* font family styles  */
+.tajawal-light {
+  font-family: "Tajawal", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+/* (header) Navbar styles  */
+
+.navbar-nav {
+  font-weight: bold;
+}
+
+.navbar-brand img {
+  width: 90px;
+}
+
+/* style of button in navbar */
+.d-flex .btn {
+  background: #0a9b9d;
+  color: white;
+  padding: 10px 20px;
+  transition: 0.2s;
+}
+
+.d-flex .btn:hover {
+  background: #387dff;
+  color: white;
+  transition: 0.2s;
+}
+
+/* About us section styles  */
+.section {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  justify-content: space-evenly;
+  align-items: center;
+  align-content: center;
+  margin-top: 60px;
+
+  .img {
+    margin-left: 20px;
+  }
+
+  .img img {
+    width: 550px;
+    border-radius: 20px;
+  }
+
+  .img:hover {
+    animation: img 2s ease-in-out infinite;
+    opacity: 0.8;
+    transition: 0.5s;
+  }
+
+  .txt {
+    width: 500px;
+    line-height: 32px;
+  }
+
+  .txt h3 {
+    margin-bottom: 20px;
+  }
+
+  .txt p {
+    font-size: 18px;
+  }
+
+  .txt .card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: space-around;
+    margin-top: 50px;
+    border: none;
+  }
+
+  .txt .card .icon {
+    display: flex;
+    align-items: center;
+    font-size: 50px;
+    color: #6ec1e4;
+  }
+
+  .txt .card .card-text {
+    text-align: left;
+  }
+
+  .txt .card .card-text h2 {
+    margin-bottom: 10px;
+    font-size: 24px;
+    color: #6ec1e4;
+  }
+
+  .txt .card .card-text p {
+    color: #7a7a7a;
+    font-size: 16px;
+    margin-top: 20px;
+  }
+}
+
+@keyframes img {
+  0% {
+    transform: translateY(-8px);
+  }
+
+  50% {
+    transform: translateY(12px);
+  }
+
+  100% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .section {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .section .txt {
+    margin-top: 30px;
+    line-height: 29px;
+    width: 100%;
+    padding: 0 10px;
+  }
+
+  .section .txt h3 {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  .section .txt p {
+    text-align: center;
+    font-weight: 100;
+    font-size: 17px;
+  }
+
+  .section .img {
+    margin: 0;
+  }
+
+  .section .img img {
+    width: 100%;
+  }
+}
+
+/* Responsive of icon section(About us) */
+@media (max-width: 600px) {
+  .section .txt .card {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-content: center;
+    margin-top: 50px;
+    border: none;
+  }
+
+  .section .txt .card .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    margin-bottom: 10px;
+    color: #6ec1e4;
+  }
+
+  .section .txt .card .card-text {
+    text-align: center;
+  }
+
+  .section .txt .card .card-text h2 {
+    margin-bottom: 10px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #6ec1e4;
+  }
+
+  .section .txt .card .card-text p {
+    color: #7a7a7a;
+    font-weight: 400;
+    font-size: 16px;
+    /* margin-top: 20px; */
+  }
+}
+
+/* Vision and Goals section styles  */
+section {
+  background-color: #404041;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 40px 0;
+  margin-top: 80px;
+
+  .logo img {
+    width: 130px;
+  }
+
+  .card {
+    width: 370px;
+    height: 320px;
+    padding: 30px 20px;
+    border: none;
+    border-radius: 15px;
+  }
+
+  .fa-eye-low-vision {
+    color: #127a7b;
+    font-size: 2.5rem;
+  }
+
+  .fa-users-gear {
+    color: #127a7b;
+    font-size: 2.5rem;
+  }
+
+  .card h3 {
+    margin-top: 15px;
+    font-size: 22px;
+  }
+
+  .vision:hover .card {
+    background-color: #615cd3ad;
+    background-image: url(../image/رؤيتنا.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    transition: 0.6s;
+  }
+
+  .our:hover .card {
+    background-color: #615cd3ad;
+    background-image: url(../image/هدفنا.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    transition: 0.6s;
+  }
+
+  .card p {
+    margin-top: 20px;
+    color: #474747;
+    font-size: 16px;
+    line-height: 28px;
+    word-spacing: 2px;
+    font-weight: 400;
+  }
+}
+
+/* Responsive Vision and Goals section */
+@media (max-width: 600px) {
+  section {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 40px 20px;
+  }
+
+  section .card {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* Our advantages section styles  */
+.our-advantages {
+  display: flex;
+  align-items: center;
+  margin-top: 80px;
+  margin-bottom: 80px;
+
+  .img_advantage:hover {
+    animation: img 2s ease-in-out infinite;
+    opacity: 0.8;
+    transition: 0.5s;
+  }
+
+  .img_advantage img {
+    width: 530px;
+    border-radius: 10px;
+    margin-right: 80px;
+  }
+
+  .list_group-advantage {
+    margin-right: 50px;
+  }
+
+  .list_group-advantage ul {
+    line-height: 45px;
+  }
+
+  .list_group-advantage ul li {
+    font-weight: 400;
+    font-size: 17px;
+  }
+
+  .list_group-advantage ul h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .list_group-advantage ul .margin-plus {
+    margin-top: 15px;
+  }
+
+  .list_group-advantage ul li:hover {
+    color: #1a7efb;
+    transition: 0.4s;
+  }
+}
+
+/* Responsive Our advantages section */
+@media (max-width: 600px) {
+  .our-advantages {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    gap: 40px;
+  }
+
+  .our-advantages .img_advantage img {
+    width: 100%;
+    border-radius: 10px;
+    padding: 0 10px;
+    margin: 0;
+  }
+
+  .our-advantages .list_group-advantage {
+    margin: 0;
+    text-align: right;
+  }
+
+  .our-advantages .list_group-advantage ul {
+    line-height: 45px;
+  }
+  .our-advantages .list_group-advantage ul li {
+    font-weight: 300;
+  }
+}
+
+/* Our Services Styles */
+.our_services-container {
+  margin-top: 80px;
+  background: #fafafa;
+
+  .text_body-top {
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .text_body-top h2 {
+    font-size: 32px;
+    font-family: "Tajawal", sans-serif;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .text_body-top p {
+    font-size: 15px;
+    color: #000000;
+  }
+
+  .text_body-top .star-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .text_body-top .star-div .line-right,
+  .text_body-top .star-div .line-left {
+    width: 130px;
+    height: 1px;
+    background: #000000;
+  }
+
+  .fa-star {
+    font-size: 20px;
+    padding: 0 15px;
+  }
+
+  .card_services-container {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    align-content: center;
+    padding: 40px 20px;
+    gap: 10px;
+  }
+
+  .card_services-container .card {
+    width: 240px;
+    height: 300px;
+    border: none;
+    border-radius: 10px;
+    text-align: center;
+    background: #404041;
+    border: soloid 3px #000000d7;
+    transition: 0.3s;
+    box-shadow: 0px 0px 10px 0px #00000080;
+  }
+
+  .card_services-container .card:hover {
+    box-shadow: 0px 0px 30px 0px #00000094;
+    transform: translateY(-10px);
+    transition: 0.3s;
+  }
+
+  .card_services-container .card .icon {
+    color: #ffffff;
+    font-size: 50px;
+  }
+
+  .card_services-container .card h5 {
+    font-size: 22px;
+    color: #ffffff;
+  }
+
+  .card_services-container .card p {
+    font-size: 16px;
+    color: #dfdddd;
+    font-weight: 400;
+  }
+}
+
+/* Responsive Our Services section */
+@media (max-width: 600px) {
+  .our_services-container .card_services-container {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 10px;
+    gap: 25px;
+
+    .card {
+      width: 100%;
+      height: 200px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    .card:hover {
+      box-shadow: 0px 0px 30px 0px #00000094;
+      transform: translateY(0);
+      transition: 0.3s;
+    }
+  }
+}
+
+/* Financing Terms section styles */
+.financing_terms-container {
+  background-color: transparent;
+  background-image: linear-gradient(180deg, #404041 0%, #0060ae 100%);
+  padding: 60px 20px;
+
+  .main-section {
+    text-align: center;
+    color: #ffffff;
+    font-family: "Tajawal", sans-serif;
+    font-weight: 900;
+    margin-top: 50px;
+
+    .star-div {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .star-div .icon {
+      font-size: 20px;
+      padding: 0 15px;
+    }
+
+    .star-div .line-right,
+    .star-div .line-left {
+      width: 100px;
+      height: 2px;
+      background: #ffffff;
+    }
+  }
+
+  .financing_terms-cards {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 40px;
+
+    .background-retired {
+      background-image: url(../image/المتقاعدين.jpg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      width: 600px;
+      height: 350px;
+      border-radius: 15px;
+    }
+
+    .background-local {
+      background-image: url(../image/القطاع\ الحكومي.jpg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      width: 600px;
+      height: 350px;
+      border-radius: 15px;
+    }
+
+    .background-private {
+      background-image: url(../image/الخاص.jpg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      width: 600px;
+      height: 350px;
+      border-radius: 15px;
+    }
+
+    .background-resident {
+      background-image: url(../image/تمويل\ المقيمين.jpg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      width: 600px;
+      height: 350px;
+      border-radius: 15px;
+    }
+
+    .financing-card {
+      width: 600px;
+      height: 350px;
+      border-radius: 15px;
+      background-color: #292929ac;
+      position: relative;
+
+      ul {
+        color: #ffffff;
+        font-size: 18px;
+        font-weight: 400;
+        margin-right: 12px;
+        position: absolute;
+        top: 63%;
+      }
+
+      ul h5 {
+        font-size: 18px;
+        margin-bottom: 15px;
+        font-weight: 400;
+      }
+    }
+  }
+}
+
+/* Responsive Financing Terms section */
+@media (max-width: 600px) {
+  .financing_terms-container .financing_terms-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+    .background-retired {
+      background-image: url(../image/المتقاعدين.jpg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      width: 100%;
+      height: 300px;
+      border-radius: 15px;
+    }
+
+    .background-local {
+      background-image: url(../image/القطاع\ الحكومي.jpg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      width: 100%;
+      height: 300px;
+      border-radius: 15px;
+    }
+
+    .background-private {
+      background-image: url(../image/الخاص.jpg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      width: 100%;
+      height: 300px;
+      border-radius: 15px;
+    }
+
+    .background-resident {
+      background-image: url(../image/تمويل\ المقيمين.jpg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      width: 100%;
+      height: 300px;
+      border-radius: 15px;
+    }
+
+    .financing-card {
+      width: 100%;
+      height: 300px;
+      border-radius: 15px;
+      background-color: #292929ac;
+      position: relative;
+
+      ul {
+        color: #ffffff;
+        font-size: 15px;
+        font-weight: 400;
+        margin-right: 12px;
+        position: absolute;
+        top: 61%;
+      }
+
+      ul h5 {
+        font-size: 17px;
+        margin-bottom: 15px;
+        font-weight: 400;
+      }
+    }
+  }
+}
+
+.line-between_footer {
+  background-color: #ffffff;
+  height: 1px;
+  width: 100%;
+}
+
+/* Footer styles  */
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  align-content: center;
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 0 20px;
+  padding-top: 50px;
+  padding-bottom: 200px;
+
+  .right-corner .logo img {
+    width: 120px;
+  }
+
+  .right-corner p {
+    margin-top: 20px;
+    line-height: 28px;
+    font-size: 14px;
+    width: 350px;
+  }
+
+  .mid-corner {
+    text-align: center;
+
+    h3 {
+      margin-bottom: 20px;
+      font-size: 22px;
+    }
+
+    ul li {
+      margin-bottom: 15px;
+      font-size: 16px;
+    }
+
+    ul li a {
+      color: #ffffff;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+  }
+
+  .left-corner {
+    text-align: center;
+    margin-left: 20px;
+
+    .info {
+      padding-left: 40px;
+    }
+
+    .info h4 a {
+      text-decoration: none;
+      color: #ffffff;
+      font-size: 18px;
+      font-weight: 400;
+    }
+
+    .info h4 a:hover {
+      font-family: "Tajawal";
+    }
+
+    .telephone a {
+      text-decoration: none;
+      color: #ffffff;
+      font-size: 18px;
+    }
+
+    .telephone a:hover {
+      font-size: 15px;
+    }
+
+    .information-biut_sadad a {
+      text-decoration: none;
+      color: #ffffff;
+      font-size: 18px;
+    }
+
+    .information-biut_sadad a:hover {
+      font-size: 15px;
+    }
+
+    .social-media {
+      margin-top: 10px;
+    }
+
+    .social-media a {
+      color: #ffffff;
+      font-size: 20px;
+      margin-left: 10px;
+    }
+  }
+}
+
+/* Responsive footer styles */
+@media (max-width: 600px) {
+  footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    padding: 20px;
+    gap: 40px;
+
+    .right-corner p {
+      width: 100%;
+      text-align: center;
+    }
+
+    .mid-corner ul li {
+      font-size: 14px;
+    }
+
+    .left-corner {
+      text-align: center;
+
+      .info h4 a {
+        text-decoration: none;
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: 400;
+      }
+
+      .info h4 a:hover {
+        font-family: "Tajawal";
+      }
+
+      .telephone a {
+        text-decoration: none;
+        color: #ffffff;
+        font-size: 16px;
+      }
+
+      .telephone a:hover {
+        font-size: 15px;
+      }
+
+      .information-biut_sadad a {
+        text-decoration: none;
+        color: #ffffff;
+        font-size: 16px;
+      }
+
+      .information-biut_sadad a:hover {
+        font-size: 15px;
+      }
+
+      .social-media {
+        text-align: center;
+        margin-top: 10px;
+      }
+
+      .social-media a {
+        color: #ffffff;
+        font-size: 20px;
+      }
+    }
+  }
+}
+
+/* Style of end */
+.END-WEB {
+  background: #1a1a1a;
+  text-align: center;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+}
+
+.END-WEB p {
+  color: #dfdddd;
+  text-decoration: none;
+}
+
+
+/* Responsive for tablet devices */
+@media (min-width: 601px) and (max-width: 992px) {
+  .section {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .section .txt {
+    margin-top: 30px;
+    line-height: 29px;
+    width: 100%;
+    padding: 0 10px;
+  }
+
+  .section .txt h3 {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+
+  .section .txt p {
+    text-align: center;
+    font-weight: 100;
+    font-size: 17px;
+  }
+
+  .section .img {
+    margin: 0;
+  }
+
+  .section .img img {
+    width: 100%;
+  }
+
+  .section .txt .card {
+    display: grid;
+    grid-template-columns: 1fr;
+    justify-content: center;
+    margin-top: 50px;
+    border: none;
+  }
+
+  .section .txt .card .icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 50px;
+    margin-bottom: 10px;
+    color: #6ec1e4;
+  }
+
+  .section .txt .card .card-text {
+    text-align: center;
+  }
+
+  .section .txt .card .card-text h2 {
+    margin-bottom: 10px;
+    font-size: 24px;
+    font-weight: 700;
+    color: #6ec1e4;
+  }
+
+  .section .txt .card .card-text p {
+    color: #7a7a7a;
+    font-weight: 400;
+    font-size: 16px;
+  }
+
+  section {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 40px 20px;
+  }
+
+  section .card {
+    width: 100%;
+    height: auto;
+  }
+
+  .our-advantages {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    gap: 40px;
+  }
+
+  .our-advantages .img_advantage img {
+    width: 100%;
+    border-radius: 10px;
+    padding: 0 10px;
+    margin: 0;
+  }
+
+  .our-advantages .list_group-advantage {
+    margin: 0;
+    text-align: right;
+  }
+
+  .our-advantages .list_group-advantage ul {
+    line-height: 45px;
+  }
+
+  .our_services-container .card_services-container {
+    display: flex;
+    flex-direction: column;
+    padding: 20px 10px;
+    gap: 25px;
+
+    .card {
+      width: 100%;
+      height: 200px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    .card:hover {
+      box-shadow: 0px 0px 30px 0px #00000094;
+      transform: translateY(0);
+      transition: 0.3s;
+    }
+  }
+
+  .financing_terms-container .financing_terms-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+
+    .background-retired {
+      background-image: url(../image/المتقاعدين.jpg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      width: 100%;
+      height: 300px;
+      border-radius: 15px;
+    }
+
+    .background-local {
+      background-image: url(../image/القطاع\ الحكومي.jpg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      width: 100%;
+      height: 300px;
+      border-radius: 15px;
+    }
+
+    .background-private {
+      background-image: url(../image/الخاص.jpg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      width: 100%;
+      height: 300px;
+      border-radius: 15px;
+    }
+
+    .background-resident {
+      background-image: url(../image/تمويل\ المقيمين.jpg);
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      width: 100%;
+      height: 300px;
+      border-radius: 15px;
+    }
+
+    .financing-card {
+      width: 100%;
+      height: 300px;
+      border-radius: 15px;
+      background-color: #292929ac;
+      position: relative;
+
+      ul {
+        color: #ffffff;
+        font-size: 15px;
+        font-weight: 400;
+        margin-right: 12px;
+        position: absolute;
+        top: 61%;
+      }
+
+      ul h5 {
+        font-size: 17px;
+        margin-bottom: 15px;
+        font-weight: 400;
+      }
+    }
+  }
+
+  footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+    padding: 20px;
+    gap: 40px;
+    text-align: center;
+
+    .right-corner p {
+      width: 100%;
+      text-align: center;
+    }
+
+    .mid-corner ul li {
+      font-size: 14px;
+    }
+
+    .left-corner {
+      text-align: center;
+
+      .info h4 a {
+        text-decoration: none;
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: 400;
+      }
+
+      .info h4 a:hover {
+        font-family: "Tajawal";
+      }
+
+      .telephone a {
+        text-decoration: none;
+        color: #ffffff;
+        font-size: 16px;
+      }
+
+      .telephone a:hover {
+        font-size: 15px;
+      }
+
+      .information-biut_sadad a {
+        text-decoration: none;
+        color: #ffffff;
+        font-size: 16px;
+      }
+
+      .information-biut_sadad a:hover {
+        font-size: 15px;
+      }
+
+      .social-media {
+        text-align: center;
+        margin-top: 10px;
+      }
+
+      .social-media a {
+        color: #ffffff;
+        font-size: 20px;
+      }
+    }
+  }
+}
